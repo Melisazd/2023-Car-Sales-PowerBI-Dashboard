@@ -1,23 +1,52 @@
-# 2023-Car-Sales-PowerBI-Dashboard
-# Araç Satış ve Pazarlama Analizi Dashboard'u (Power BI)
+# Otomotiv Satış, Müşteri Tercihleri ve Talep Planlama Analizi
 
-Bu projede, 2022 ve 2023 yıllarına ait araç satış verilerini analiz ederek marka, model, yakıt tipi ve kasa tiplerine göre satış performansını inceledim. Amacım, ham veriyi analiz ve görselleştirme süreçlerine uygun hale getirerek karar vericilerin hızlıca inceleyebileceği sade ve etkileşimli bir yönetici özeti oluşturmaktı.
+## Projenin Amacı ve İş Problemi
 
-## 📊 Temel İstatistikler ve İş Bulguları
+Bu projede, otomotiv sektöründeki satış verileri kullanılarak marka ve model bazında satış performansının, müşteri tercihlerinin ve yıllara göre pazar eğilimlerinin analiz edilmesi amaçlanmıştır.
 
-- **Genel Satış Hacmi:** Toplam 21 farklı marka ve 80 model üzerinden 272.840 adet araç satışı gerçekleşti. Ortalama araç fiyatı 34.640 $ olarak hesaplandı.
-- **Yıllık Dağılım:** Toplam satışların yaklaşık %99'u (270.040 adet) 2022 yılında, yaklaşık %1'i ise 2023 yılında (2.800 adet) gerçekleşti.
-- **Kasa ve Yakıt Tercihleri:** Satış adetleri SUV kasa tipinde yoğunlaşırken, benzinli araçlar yakıt türleri arasında en yüksek satış hacmine ulaştı.
-- **Marka ve Model Liderliği:** Satış adetlerinde Honda Fit (14.400 adet), Hyundai Venue (13.800 adet) ve Kia Soul (13.200 adet) ilk üç sırada yer aldı.
+Çalışma kapsamında eksik veriler kontrol edilmiş; marka, model, kasa tipi, renk, yakıt türü, fiyat ve donanım özellikleri satış adetleri ve müşteri değerlendirme puanları açısından incelenmiştir.
 
-## 🛠️ Uygulanan Teknik Adımlar
+SQL analizleri ve Power BI görselleştirmeleriyle satış performansının farklı boyutlarda değerlendirilmesi hedeflenmiştir.
 
-- **Veri Temizleme ve Dönüştürme (Power Query):** Metin formatındaki satış rakamları sayısal veri tipine dönüştürülerek analiz için hazırlandı.
-- **DAX Hesaplamaları:** Benzersiz marka ve model sayılarını takip etmek amacıyla DAX ölçüleri oluşturuldu.
-- **Veri Görselleştirme:** Kartlar, halka grafikler, yatay ve dikey çubuk grafikler ile birikimli alan grafikleri kullanılarak satış verileri farklı boyutlarda görselleştirildi.
+## Kullanılan Araçlar ve Yöntemler
 
-## 📁 Depo İçeriği
+- **Veritabanı:** Microsoft SQL Server
+- **Veri Görselleştirme:** Microsoft Power BI
+- **Uygulanan SQL Teknikleri:**
+  - Veri kalitesi kontrolleri ve eksik değerlerin tespiti
+  - `GROUP BY` ve `ORDER BY` ile gruplama ve sıralama
+  - `SUM`, `AVG` ve `ROUND` ile toplulaştırma ve hesaplamalar
+  - `TRY_CAST` ile veri tipi dönüşümü
+  - `LEFT` ile metin alanlarından veri çıkarımı
+  - `TOP` ile ilk sıralardaki sonuçların belirlenmesi
 
-- `Car_Sales_Analysis.pbix`: Power BI proje dosyası
-- `2023_Car_Dataset.csv`: Analizde kullanılan veri seti
-- `dashboard.png`: Raporun genel görünümü</Writing
+## Analiz Başlıkları ve Kapsam
+
+1. **Veri Hazırlığı ve Kalite Kontrolü:** Eksik değer içeren kayıtların tespit edilmesi.
+2. **Satış Performansı Analizi:** Marka ve model bazında satış tutarlarının ve satış adetlerinin karşılaştırılması.
+3. **Müşteri Tercihleri:** Kasa tipi ve renk seçeneklerine göre satış adetlerinin incelenmesi.
+4. **Yakıt Tüketimi ve Satış Analizi:** Yakıt türü ve MPG değerlerine göre satış tutarlarının ve satış adetlerinin karşılaştırılması.
+5. **Fiyat ve Müşteri Memnuniyeti Analizi:** Model bazında ortalama araç fiyatı, toplam satış tutarı ve müşteri değerlendirme puanlarının incelenmesi.
+6. **Güvenlik ve Donanım Özellikleri:** Güvenlik ve eğlence donanımlarına göre satış tutarlarının ve müşteri değerlendirme puanlarının karşılaştırılması.
+7. **Piyasa Eğilimi (Trend) Analizi:** Yıllara göre marka, model, kasa tipi ve yakıt türü bazında satış adetlerinin incelenmesi.
+
+## Power BI Dashboard
+
+SQL analizlerini görselleştirmek ve otomotiv satış performansını farklı boyutlarda incelemek amacıyla Microsoft Power BI kullanılarak etkileşimli bir dashboard hazırlanmıştır.
+
+Dashboard üzerinden satış adetleri, marka ve model performansı, yakıt türü ve kasa tipi dağılımları görsel olarak incelenebilmektedir.
+
+**Dashboard Projesi:** [2023 Car Sales Power BI Dashboard](https://github.com/Melisazd/2023-Car-Sales-PowerBI-Dashboard)
+
+**Dashboard Görseli:**
+
+![Otomotiv Satış Analizi Dashboard](https://github.com/Melisazd/2023-Car-Sales-PowerBI-Dashboard/blob/main/dashboard.png)
+
+## Proje Kazanımları
+
+- SQL kullanarak satış verilerini sorgulama ve analiz etme
+- Veri kalitesi kontrolleri gerçekleştirme
+- Marka, model ve ürün özelliklerine göre satış performansını karşılaştırma
+- Toplulaştırma fonksiyonlarıyla iş göstergeleri oluşturma
+- Power BI ile analiz sonuçlarını görselleştirme
+- Verileri yönetici raporu formatında sunma
